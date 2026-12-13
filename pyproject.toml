@@ -1,0 +1,14 @@
+[project]
+name = "object-detection-classical-cv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "opencv-python>=5.1.0.95",
+    "pillow>=13.0.0",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.1",
+]
